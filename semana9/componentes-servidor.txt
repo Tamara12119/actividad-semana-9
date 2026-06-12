@@ -1,0 +1,14 @@
+Sistema operativo:
+Es la base de software que administra el hardware del servidor. Controla los recursos físicos como la memoria RAM, el almacenamiento y el procesador, permitiendo que otros programas se ejecuten de forma segura.
+
+Node.js:
+Es el entorno de ejecución que permite correr código JavaScript del lado del servidor. Se encarga de interpretar nuestro código fuera del navegador, manejando múltiples peticiones de forma rápida y eficiente.
+
+Aplicación server.js:
+Es el archivo de código que creamos utilizando el framework Express. Define la lógica de nuestro servicio, especificando qué rutas existen (como '/' o '/estado') y qué responder cuando un usuario accede a ellas.
+
+Puerto:
+Es un punto de acceso o "puerta virtual" específica (en este caso el 3000) dentro del servidor. Sirve para que el sistema operativo sepa exactamente a qué aplicación debe dirigir las solicitudes web que llegan desde internet.
+
+Logs:
+Son archivos de texto donde el servidor registra automáticamente los eventos, accesos y errores ocurridos durante su ejecución. Son fundamentales para auditar el sistema, detectar fallas y solucionar problemas de estabilidad.
